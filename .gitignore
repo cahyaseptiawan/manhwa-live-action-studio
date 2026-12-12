@@ -1,4 +1,4 @@
-# Media & render cache (jangan push file video/audio berat ke Git!)
+# Media & render cache (jangan push file video/audio berat selain Video Manual!)
 *.mp4
 *.mov
 *.mkv
@@ -9,17 +9,19 @@
 *.aac
 *.flac
 
-# Folder kerja & klip lokal
+# Folder kerja & klip render sementara
 **/_work_cinema/
 **/clips/
-**/frames/
 episodes/**/clips/*
-episodes/**/frames/*
 
-# Kecuali 3 gambar Master Character Lock di characters/ (WAJIB ikut repo agar semua AI memakai wajah aktor yang sama!)
+# Izinkan folder Video Manual (klip MP4 pilihan user) & Keyframe JPG + 3 Ref Aktor ikut repo!
+!Video Manual/
+!Video Manual/*.mp4
 !characters/ref_jiwoo.jpg
 !characters/ref_kayden_human.jpg
 !characters/ref_kayden_cat.jpg
+!episodes/eleceed-ep01-part1/frames/
+!episodes/eleceed-ep01-part1/frames/*.jpg
 
 # Rahasia & API Keys (JANGAN PERNAH PUSH KE GIT!)
 .env

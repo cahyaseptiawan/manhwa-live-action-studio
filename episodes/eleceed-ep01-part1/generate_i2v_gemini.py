@@ -261,7 +261,11 @@ def main():
             active_key = keys[key_idx]
             client = genai.Client(
                 api_key=active_key,
-                http_options=types.HttpOptions(api_version="v1beta", timeout=args.timeout * 1000),
+                http_options=types.HttpOptions(
+                    api_version="v1beta",
+                    timeout=args.timeout * 1000,
+                    retry_options=types.HttpRetryOptions(attempts=1),
+                ),
             )
             try:
                 generate_one_scene(

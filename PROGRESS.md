@@ -31,8 +31,10 @@
 - [x] **Skrip Film 5 Babak + 28 Prompt Keyframe (16:9) + 28 Motion Prompt (I2V)** untuk Veo 3 / Google Flow / Kling AI / Hailuo AI di [`episodes/eleceed-ep01-part1/SCRIPT-AND-PROMPTS.md`](episodes/eleceed-ep01-part1/SCRIPT-AND-PROMPTS.md) — *(Antigravity, 13 Des 2026)*
 - [x] **Paket SEO YouTube Global + Chapters + Tags + 3 Prompt Thumbnail High-CTR** di [`episodes/eleceed-ep01-part1/YOUTUBE-SEO.md`](episodes/eleceed-ep01-part1/YOUTUBE-SEO.md) — *(Antigravity, 13 Des 2026)*
 - [x] **Skrip Assembly Otomatis 1080p 24fps (`assemble_cinema.py`)** di [`episodes/eleceed-ep01-part1/assemble_cinema.py`](episodes/eleceed-ep01-part1/assemble_cinema.py) (sudah diuji `py_compile` + `--vo-only` sukses: **191,96 detik / 3 menit 12 detik**) — *(Antigravity, 13 Des 2026)*
-- [x] **Skrip Generator Video Bergerak Gemini API (`generate_i2v_gemini.py`)** di [`episodes/eleceed-ep01-part1/generate_i2v_gemini.py`](episodes/eleceed-ep01-part1/generate_i2v_gemini.py) (`gemini-omni-1.2-flash`, first-frame + character ref, auto-resume, multi-API-key rotasi otomatis saat kuota 429 habis) — *(Antigravity, 13 Des 2026)*
-- [x] **5 Keyframe Start-Frame 16:9 Scene 01–05** sudah digenerate & lolos QC wajah/rambut kanon Kayden (disimpan lokal di `episodes/eleceed-ep01-part1/frames/scene_01..05.jpg`, siap langsung diubah ke video bergerak I2V) — *(Antigravity, 13 Des 2026)*
+- [x] **File Subtitle Bahasa Inggris (`.srt`)** siap upload YouTube CC di [`episodes/eleceed-ep01-part1/eleceed-ep01-part1-1080p-24fps.srt`](episodes/eleceed-ep01-part1/eleceed-ep01-part1-1080p-24fps.srt) — *(Antigravity, 13 Des 2026)*
+- [x] **Skrip Generator Keyframe (`generate_frames_gemini.py`) & Generator Video (`generate_i2v_gemini.py`)** (butuh Gemini API Paid Tier / billing aktif) — *(Antigravity, 13 Des 2026)*
+- [x] **5 Keyframe Start-Frame 16:9 Scene 01–05** sudah digenerate, lolos QC kanon Kayden, dan tersimpan di repo (`episodes/eleceed-ep01-part1/frames/scene_01..05.jpg`) — *(Antigravity, 13 Des 2026)*
+- [x] **5 Klip Video Bergerak Scene 01–05** sudah dibuat manual oleh Yahana & dipindahkan rapi ke folder **`Video Manual/01.mp4` s.d. `Video Manual/05.mp4`** *(JANGAN digabung jadi 1 dulu sampai semua 28 scene selesai!)* — *(Yahana + Antigravity, 13 Des 2026)*
 
 ---
 
@@ -73,11 +75,11 @@
 
 | Scene | Babak | Ref Aktor Wajib | Keyframe (`frames/`) | Video Bergerak I2V (`clips/`) | Catatan / Generator Dipakai |
 |---:|---|---|---:|---:|---|
-| 01 | Act 1: Seoul Midnight Storm | *(tanpa aktor)* | `[x]` | `[ ]` | Keyframe 16:9 lolos QC; siap I2V Gemini |
-| 02 | Act 1: Enter Kayden (Human) | `ref_kayden_human.jpg` | `[x]` | `[ ]` | Keyframe 16:9 lolos QC (wajah & rambut hitam half-up terkunci); siap I2V Gemini |
-| 03 | Act 1: Surrounded on Rooftop | `ref_kayden_human.jpg` | `[x]` | `[ ]` | Keyframe 16:9 lolos QC (3 pengejar + aura merah/ungu); siap I2V Gemini |
-| 04 | Act 1: Lightning Climax Clash | `ref_kayden_human.jpg` | `[x]` | `[ ]` | Keyframe 16:9 lolos QC (serangan petir + beton pecah); siap I2V Gemini |
-| 05 | Act 1: Falling Into Neon Alley | `ref_kayden_human.jpg` | `[x]` | `[ ]` | Keyframe 16:9 lolos QC (gang neon hujan + uap); siap I2V Gemini |
+| 01 | Act 1: Seoul Midnight Storm | *(tanpa aktor)* | `[x]` | `[x]` | Video selesai: `Video Manual/01.mp4` |
+| 02 | Act 1: Enter Kayden (Human) | `ref_kayden_human.jpg` | `[x]` | `[x]` | Video selesai: `Video Manual/02.mp4` |
+| 03 | Act 1: Surrounded on Rooftop | `ref_kayden_human.jpg` | `[x]` | `[x]` | Video selesai: `Video Manual/03.mp4` |
+| 04 | Act 1: Lightning Climax Clash | `ref_kayden_human.jpg` | `[x]` | `[x]` | Video selesai: `Video Manual/04.mp4` |
+| 05 | Act 1: Falling Into Neon Alley | `ref_kayden_human.jpg` | `[x]` | `[x]` | Video selesai: `Video Manual/05.mp4` |
 | 06 | Act 1: Pursuers Closing In | *(siluet)* | `[ ]` | `[ ]` | — |
 | 07 | Act 2: Cornered Behind Boxes | `ref_kayden_human.jpg` | `[ ]` | `[ ]` | — |
 | 08 | Act 2: Lightning Cocoon VFX | `ref_kayden_human.jpg` | `[ ]` | `[ ]` | — |
