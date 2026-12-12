@@ -1,0 +1,114 @@
+# PROGRESS & CHECKLIST MULTI-AI — Manhwa Live-Action AI Cinema Studio
+
+> **UNTUK SEMUA AI YANG MEMBACA REPO INI (Antigravity, Muse AI / Adi, atau AI Lain):**
+> Baca file ini **PERTAMA KALI** sebelum mengerjakan apa pun agar **tidak mengulang pekerjaan yang sudah selesai** dan tahu persis langkah berikutnya!
+> **ATURAN WAJIB:** Setiap kali menyelesaikan satu item di bawah, ubah `[ ]` menjadi `[x]`, catat nama AI + tanggal, lalu commit & push (teks saja — jangan push file `.mp4`/`.mp3`/`.wav`).
+
+---
+
+## Ringkasan Status Proyek Saat Ini
+
+| Item | Status | PIC / Pemilik | Keterangan |
+|---|---|---|---|
+| **Repo Terpisah Khusus Live-Action** | **SELESAI** | Antigravity | 100% terpisah dari `arcadia-shorts-studio` (ChibiQuest ID) |
+| **Episode Aktif:** `eleceed-ep01-part1` | **SIAP PRODUKSI VISUAL (I2V)** | Antigravity → AI Video / Muse AI | Skrip, 28 prompt, 3 aktor terkunci, VO/SRT & skrip assembly sudah selesai; tinggal generate 28 keyframe + 28 klip bergerak MP4 |
+| **Channel YouTube Baru (Bersih 1 Niche)** | **BELUM DIBUAT** | Yahana | Wajib channel baru khusus Manhwa Live Action + warm-up 2–3 hari |
+
+---
+
+## 1. CHECKLIST YANG SUDAH SELESAI (`[x]`) — JANGAN DIULANG!
+
+### Fondasi Studio & Strategi Channel
+- [x] **Struktur repo terpisah** khusus Long-Form 16:9 Manhwa Live-Action AI Cinema (`README.md`, `.gitignore`, `PROGRESS.md`) — *(Antigravity, 13 Des 2026)*
+- [x] **Blueprint Channel Baru & Aturan Anti-Copyright** di [`CHANNEL-BLUEPRINT.md`](CHANNEL-BLUEPRINT.md) (branding, bio English, checklist warm-up 2–3 hari, kebijakan Fan-Made bebas panel Webtoon) — *(Antigravity, 13 Des 2026)*
+
+### Episode 1 (Part 1): *ELECEED — "The Lightning Cat"*
+- [x] **Character Lock Bible (3 Aktor K-Drama Realistis)** di [`characters/ELECEED-EP01-CAST.md`](characters/ELECEED-EP01-CAST.md) — *(Antigravity, 13 Des 2026)*
+- [x] **3 Gambar Referensi Master Character Lock** sudah digenerate, lolos cek visual, dan **tersimpan langsung di repo** agar semua AI memakai wajah & kucing yang sama persis:
+  - [x] [`characters/ref_jiwoo.jpg`](characters/ref_jiwoo.jpg) — Seo Jiwoo (remaja SMA Korea, 16:9 ARRI Alexa look)
+  - [x] [`characters/ref_kayden_human.jpg`](characters/ref_kayden_human.jpg) — Kayden wujud manusia (trench coat hitam, mata biru petir, hujan malam Seoul)
+  - [x] [`characters/ref_kayden_cat.jpg`](characters/ref_kayden_cat.jpg) — Kayden wujud kucing oren gendut fotorealistis (tatapan sombong berwibawa)
+- [x] **Skrip Film 5 Babak + 28 Prompt Keyframe (16:9) + 28 Motion Prompt (I2V)** untuk Veo 3 / Google Flow / Kling AI / Hailuo AI di [`episodes/eleceed-ep01-part1/SCRIPT-AND-PROMPTS.md`](episodes/eleceed-ep01-part1/SCRIPT-AND-PROMPTS.md) — *(Antigravity, 13 Des 2026)*
+- [x] **Paket SEO YouTube Global + Chapters + Tags + 3 Prompt Thumbnail High-CTR** di [`episodes/eleceed-ep01-part1/YOUTUBE-SEO.md`](episodes/eleceed-ep01-part1/YOUTUBE-SEO.md) — *(Antigravity, 13 Des 2026)*
+- [x] **Skrip Assembly Otomatis 1080p 24fps (`assemble_cinema.py`)** di [`episodes/eleceed-ep01-part1/assemble_cinema.py`](episodes/eleceed-ep01-part1/assemble_cinema.py) (sudah diuji `py_compile` + `--vo-only` sukses: **191,96 detik / 3 menit 12 detik**) — *(Antigravity, 13 Des 2026)*
+- [x] **File Subtitle Bahasa Inggris (`.srt`)** siap upload YouTube CC di [`episodes/eleceed-ep01-part1/eleceed-ep01-part1-1080p-24fps.srt`](episodes/eleceed-ep01-part1/eleceed-ep01-part1-1080p-24fps.srt) — *(Antigravity, 13 Des 2026)*
+
+---
+
+## 2. CHECKLIST YANG BELUM SELESAI (`[ ]`) — TUGAS BERIKUTNYA!
+
+### A. Persiapan Channel YouTube Baru (Yahana)
+- [ ] Buat channel YouTube baru 100% bersih khusus *Manhwa Live Action* (jangan campur dengan `ChibiQuest ID`)
+- [ ] Verifikasi Nomor HP (Fitur Menengah) agar bisa upload Thumbnail Custom & video panjang
+- [ ] Pasang Avatar & Banner sinematik + tempel Deskripsi Channel dari `CHANNEL-BLUEPRINT.md`
+- [ ] Warm-up akun 2–3 hari (nonton/like/sub 10–15 channel niche Manhwa/AI Film)
+
+### B. Produksi Aset Visual Bergerak — *ELECEED Episode 1 (Part 1)*
+> **WAJIB:** Hasil akhir tiap adegan harus **VIDEO BERGERAK ASLI (Image-to-Video MP4)** dari **Google Flow / Veo 3**, **Kling AI**, **Hailuo AI**, atau **Runway** — **BUKAN slideshow gambar diam!**
+> Simpan Keyframe di `episodes/eleceed-ep01-part1/frames/scene_01.jpg..scene_28.jpg` dan Video Bergerak di `episodes/eleceed-ep01-part1/clips/scene_01.mp4..scene_28.mp4`.
+
+- [ ] **Generate 28 Keyframe Start-Frame (16:9)** *(lampirkan `characters/ref_*.jpg` sesuai label tiap scene!)*
+- [ ] **Generate 28 Klip Video Bergerak (I2V MP4, 5–6 detik/klip)** memakai Motion Prompt di `SCRIPT-AND-PROMPTS.md`
+- [ ] **Generate & Finalisasi Thumbnail 16:9** dari `YOUTUBE-SEO.md` (+ tambah teks besar `ELECEED` / `LIVE ACTION • EP 1`)
+- [ ] *(Opsional)* Pilih 1 lagu BGM K-Drama sinematik bebas royalti dari YouTube Audio Library untuk `--bgm`
+
+### C. Perakitan Film Final, QC & Upload YouTube
+- [ ] Jalankan `assemble_cinema.py` untuk merakit 28 klip bergerak + VO + SFX + BGM menjadi `eleceed-ep01-part1-1080p-24fps.mp4` (`1920×1080`, 24 fps, ~3:12)
+- [ ] **QC Visual & Audio Penuh:** pastikan semua 28 klip bergerak halus seperti film asli, wajah Jiwoo & Kayden konsisten, tidak ada teks/watermark AI bocor, suara VO + hujan/petir seimbang
+- [ ] Upload Long Video ke channel YouTube baru + tempel Judul, Deskripsi, Chapters, Tags dari `YOUTUBE-SEO.md`
+- [ ] Upload file `.srt` sebagai Closed Captions (English) & aktifkan **YouTube Auto-Dubbing**
+- [ ] Centang AI Disclosure (`Ya` — konten diubah/sintetis realistis) & Audiens (`Tidak dibuat untuk anak-anak`)
+- [ ] Tempel link tayang YouTube di tabel bawah & ubah status episode ke `TERBIT`
+- [ ] *(Setelah 24 jam tayang)* Potong 1–2 klip Shorts teaser paling epic (25–35 dtk) lalu tautkan ke Long Video lewat **Related Video**
+
+### D. Episode Selanjutnya (Belum Mulai)
+- [ ] **ELECEED Episode 1 (Part 2):** *Jiwoo's Hidden Speed & Awakening* (siapkan setelah Part 1 rampung/tayang)
+
+---
+
+## 3. Pelacak Per-Scene (28 Adegan — `eleceed-ep01-part1`)
+
+> Tandai `[x]` saat file lokal sudah selesai & lolos QC karakter.
+
+| Scene | Babak | Ref Aktor Wajib | Keyframe (`frames/`) | Video Bergerak I2V (`clips/`) | Catatan / Generator Dipakai |
+|---:|---|---|---:|---:|---|
+| 01 | Act 1: Seoul Midnight Storm | *(tanpa aktor)* | `[ ]` | `[ ]` | — |
+| 02 | Act 1: Enter Kayden (Human) | `ref_kayden_human.jpg` | `[ ]` | `[ ]` | — |
+| 03 | Act 1: Surrounded on Rooftop | `ref_kayden_human.jpg` | `[ ]` | `[ ]` | — |
+| 04 | Act 1: Lightning Climax Clash | `ref_kayden_human.jpg` | `[ ]` | `[ ]` | — |
+| 05 | Act 1: Falling Into Neon Alley | `ref_kayden_human.jpg` | `[ ]` | `[ ]` | — |
+| 06 | Act 1: Pursuers Closing In | *(siluet)* | `[ ]` | `[ ]` | — |
+| 07 | Act 2: Cornered Behind Boxes | `ref_kayden_human.jpg` | `[ ]` | `[ ]` | — |
+| 08 | Act 2: Lightning Cocoon VFX | `ref_kayden_human.jpg` | `[ ]` | `[ ]` | — |
+| 09 | Act 2: Smoke Clears — Orange Cat | `ref_kayden_cat.jpg` | `[ ]` | `[ ]` | — |
+| 10 | Act 2: Proud Cat Sees His Paws | `ref_kayden_cat.jpg` | `[ ]` | `[ ]` | — |
+| 11 | Act 2: Collapsing in Rain | `ref_kayden_cat.jpg` | `[ ]` | `[ ]` | — |
+| 12 | Act 3: Convenience Store Night | `ref_jiwoo.jpg` | `[ ]` | `[ ]` | — |
+| 13 | Act 3: Feeding Stray Cats | `ref_jiwoo.jpg` | `[ ]` | `[ ]` | — |
+| 14 | Act 3: Hearing Alley Sound | `ref_jiwoo.jpg` | `[ ]` | `[ ]` | — |
+| 15 | Act 3: Stepping Into Alley | `ref_jiwoo.jpg` | `[ ]` | `[ ]` | — |
+| 16 | Act 3: First Eye Contact (Glare) | `ref_kayden_cat.jpg` | `[ ]` | `[ ]` | — |
+| 17 | Act 3: Jiwoo Sees Wounds | `ref_jiwoo.jpg` | `[ ]` | `[ ]` | — |
+| 18 | Act 3: Reaching Gentle Hand | `ref_jiwoo.jpg` + `ref_kayden_cat.jpg` | `[ ]` | `[ ]` | — |
+| 19 | Act 3: Running Home in Rain | `ref_jiwoo.jpg` + `ref_kayden_cat.jpg` | `[ ]` | `[ ]` | — |
+| 20 | Act 4: Drying Cat With Towel | `ref_jiwoo.jpg` + `ref_kayden_cat.jpg` | `[ ]` | `[ ]` | — |
+| 21 | Act 4: First-Aid Treatment | `ref_jiwoo.jpg` + `ref_kayden_cat.jpg` | `[ ]` | `[ ]` | — |
+| 22 | Act 4: Serving Cat Food | `ref_jiwoo.jpg` + `ref_kayden_cat.jpg` | `[ ]` | `[ ]` | — |
+| 23 | Act 4: Kayden Senses Jiwoo | `ref_kayden_cat.jpg` | `[ ]` | `[ ]` | — |
+| 24 | Act 4: Jiwoo Grabs Blanket | `ref_jiwoo.jpg` | `[ ]` | `[ ]` | — |
+| 25 | Act 5: Lamp Flickers & Sparks | `ref_kayden_cat.jpg` | `[ ]` | `[ ]` | — |
+| 26 | Act 5: Kayden Speaks! (Twist) | `ref_kayden_cat.jpg` | `[ ]` | `[ ]` | — |
+| 27 | Act 5: Jiwoo Freezes in Shock | `ref_jiwoo.jpg` | `[ ]` | `[ ]` | — |
+| 28 | Act 5: Warrior Shadow Finale | `ref_kayden_cat.jpg` + `ref_kayden_human.jpg` | `[ ]` | `[ ]` | — |
+
+---
+
+## 4. Pembagian Tugas Multi-AI (Anti-Bentrok)
+
+- **Antigravity (Showrunner, Scriptwriter, Director & Analyst):**
+  - Menentukan seri manhwa, struktur cerita, Character Lock Bible & 3 Master Reference Images (`characters/`), skrip 28 adegan + Motion Prompt I2V, skrip `assemble_cinema.py`, copywriting SEO YouTube, dan analisis performa.
+- **AI Pelaksana Produksi / Muse AI / Operator Video (Visual I2V, Assembly & Upload):**
+  - **BACA `PROGRESS.md` dulu** lalu kerjakan item yang masih `[ ]`:
+    1. Generate keyframe 16:9 (wajib lampirkan `characters/ref_*.jpg`) dan ubah menjadi **klip video bergerak asli (MP4)** via Veo 3 / Google Flow / Kling AI / Hailuo AI.
+    2. Jalankan `assemble_cinema.py` untuk menyatukan 28 klip + VO + SFX + BGM menjadi 1 film MP4 1080p 24fps + QC.
+    3. Upload ke channel YouTube baru menyalin persis teks dari `YOUTUBE-SEO.md` + upload `.srt`, lalu centang `[x]` di `PROGRESS.md` dan push update teks ke GitHub.

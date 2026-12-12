@@ -1,0 +1,28 @@
+# Media & render cache (jangan push file video/audio berat ke Git!)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+
+# Folder kerja & klip lokal
+**/_work_cinema/
+**/clips/
+**/frames/
+episodes/**/clips/*
+episodes/**/frames/*
+
+# Kecuali 3 gambar Master Character Lock di characters/ (WAJIB ikut repo agar semua AI memakai wajah aktor yang sama!)
+!characters/ref_jiwoo.jpg
+!characters/ref_kayden_human.jpg
+!characters/ref_kayden_cat.jpg
+
+# Python & OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
