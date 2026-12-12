@@ -2,7 +2,8 @@
 
 > **UNTUK SEMUA AI YANG MEMBACA REPO INI (Antigravity, Muse AI / Adi, atau AI Lain):**
 > Baca file ini **PERTAMA KALI** sebelum mengerjakan apa pun agar **tidak mengulang pekerjaan yang sudah selesai** dan tahu persis langkah berikutnya!
-> **ATURAN WAJIB:** Setiap kali menyelesaikan satu item di bawah, ubah `[ ]` menjadi `[x]`, catat nama AI + tanggal, lalu commit & push (teks saja — jangan push file `.mp4`/`.mp3`/`.wav`).
+> **OTORITAS OTONOM PENUH (Arahan Yahana, 13 Des 2026):** Semua AI studio memiliki **persetujuan penuh otomatis** untuk langsung meng-generate keyframe, membuat video, merapikan `Video Manual/`, menyiapkan episode/part berikutnya, melakukan QC, dan auto-push ke GitHub **tanpa perlu menunggu persetujuan manual** selama tetap mematuhi `CHARACTER-LOCK-GUIDE.md` & tidak menggabung film final sebelum semua 28 klip selesai.
+> **ATURAN WAJIB:** Setiap kali menyelesaikan satu item di bawah, ubah `[ ]` menjadi `[x]`, catat nama AI + tanggal, lalu commit & push.
 
 ---
 
