@@ -5,11 +5,11 @@
 
 ---
 
-## 1. Pilihan Judul High-CTR (Pilih 1 — Rekomendasi #1)
+## 1. Pilihan Judul High-CTR (Hasil Riset SEO 2026–2027 — Rekomendasi #1)
 
-1. **`ELECEED Live Action — Episode 1 (Part 1): The Lightning Cat | AI Cinema`** *(Paling bersih, kuat di Search & Browse!)*
-2. **`What If ELECEED Was a Netflix K-Drama? | Episode 1 Live Action (Part 1)`** *(CTR sangat tinggi untuk pembaca manhwa!)*
-3. **`ELECEED Episode 1 in REAL LIFE — When Jiwoo Met Kayden | Live Action AI Film`**
+1. **`ELECEED Live-Action — Episode 1 (Part 1) | The Lightning Cat | K-Drama AI Cinema (2027)`** *(Menangkap hype anime Eleceed 2027 + keyword Live-Action + K-Drama AI!)*
+2. **`What If ELECEED Was a Netflix K-Drama? | Episode 1 Live-Action (Part 1) | AI Cinema`**
+3. **`ELECEED (일렉시드) Live-Action Series — Episode 1 (Part 1): When Jiwoo Met Kayden`**
 
 ---
 
@@ -37,10 +37,10 @@ This is a non-profit, transformative Fan-Made AI Live-Action adaptation inspired
 
 ---
 
-## 3. Tags YouTube Studio (Siap-Tempel)
+## 3. Tags YouTube Studio (Siap-Tempel — Global English + Korean Native Boost!)
 
 ```text
-eleceed, eleceed live action, eleceed episode 1, eleceed movie, eleceed kdrama, manhwa live action, webtoon live action, jiwoo and kayden, kayden cat, ai live action movie, manhwa ai cinema, eleceed trailer, solo leveling live action, korean drama ai, eleceed recap
+eleceed, eleceed live action, eleceed episode 1, eleceed 2027, eleceed movie, eleceed kdrama, eleceed anime, manhwa live action, webtoon live action, jiwoo and kayden, kayden cat, casein nitrate, ai live action movie, manhwa live cinema, ai concept trailer, solo leveling live action, lookism live action, korean drama ai, 일렉시드, 일렉시드 실사화, 웹툰 실사화
 ```
 
 ---
