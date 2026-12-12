@@ -13,7 +13,7 @@
 |---|---|---|---|
 | **Repo Terpisah Khusus Live-Action** | **SELESAI** | Antigravity | 100% terpisah dari `arcadia-shorts-studio` (ChibiQuest ID) |
 | **Episode Aktif:** `eleceed-ep01-part1` | **SIAP PRODUKSI VISUAL (I2V)** | Antigravity → AI Video / Muse AI | Skrip, 28 prompt, 3 aktor terkunci, VO/SRT & skrip assembly sudah selesai; tinggal generate 28 keyframe + 28 klip bergerak MP4 |
-| **Channel YouTube Baru (Bersih 1 Niche)** | **BELUM DIBUAT** | Yahana | Wajib channel baru khusus Manhwa Live Action + warm-up 2–3 hari |
+| **Channel YouTube Baru (Bersih 1 Niche)** | **TERBUAT + SEO LENGKAP** | Antigravity + Yahana | **`Manhwa Live Cinema`** (`@ManhwaLiveCinema`, ID `UC2gQ65WPpINlQaCXFIg1UUw`, email `cahyaseptiawan.live@gmail.com`) — tinggal verifikasi HP (Fitur Menengah), pasang Avatar/Banner, & warm-up 2 hari! |
 
 ---
 
@@ -41,11 +41,12 @@
 
 ## 2. CHECKLIST YANG BELUM SELESAI (`[ ]`) — TUGAS BERIKUTNYA!
 
-### A. Persiapan Channel YouTube Baru (Yahana)
-- [ ] Buat channel YouTube baru 100% bersih khusus *Manhwa Live Action* (jangan campur dengan `ChibiQuest ID`)
-- [ ] Verifikasi Nomor HP (Fitur Menengah) agar bisa upload Thumbnail Custom & video panjang
-- [ ] Pasang Avatar & Banner sinematik + tempel Deskripsi Channel dari `CHANNEL-BLUEPRINT.md`
-- [ ] Warm-up akun 2–3 hari (nonton/like/sub 10–15 channel niche Manhwa/AI Film)
+### A. Persiapan Channel YouTube Baru (`Manhwa Live Cinema` — `cahyaseptiawan.live@gmail.com`)
+- [x] Buat channel YouTube baru 100% bersih khusus *Manhwa Live Action*: **`Manhwa Live Cinema`** (`https://www.youtube.com/@ManhwaLiveCinema`, Channel ID `UC2gQ65WPpINlQaCXFIg1UUw`, akun `cahyaseptiawan.live@gmail.com`) — *(Yahana + Antigravity, 13 Des 2026)*
+- [x] Atur SEO lengkap YouTube Studio: Deskripsi global + Disclaimer Fan-Made, 20 Channel Keywords (`370/500` karakter English + Korea `일렉시드 실사화`), Audiens `Tidak dibuat untuk anak-anak`, Default Upload Kategori `Film & Animasi`, Bahasa Video & Judul `English (United States)` (siap Auto-Dubbing), Komentar `Aktif` — *(Antigravity, 13 Des 2026)*
+- [ ] Verifikasi Nomor HP di YouTube Studio → Setelan → Channel → Kelayakan fitur → **Fitur menengah** *(wajib agar bisa upload Thumbnail Custom 16:9!)*
+- [ ] Pasang **Avatar & Banner 2560×1440** sinematik bertema *Manhwa Live Cinema*
+- [ ] Warm-up akun 2–3 hari (nonton/like/sub 10–15 channel niche Manhwa/AI Film secara wajar)
 
 ### B. Produksi Aset Visual Bergerak — *ELECEED Episode 1 (Part 1)*
 > **WAJIB:** Hasil akhir tiap adegan harus **VIDEO BERGERAK ASLI (Image-to-Video MP4)** dari **Google Flow / Veo 3**, **Kling AI**, **Hailuo AI**, atau **Runway** — **BUKAN slideshow gambar diam!**

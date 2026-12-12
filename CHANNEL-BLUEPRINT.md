@@ -4,13 +4,14 @@
 
 ---
 
-## 1. Identitas Channel Baru (WAJIB Terpisah dari ChibiQuest ID!)
+## 1. Identitas Channel Baru (SUDAH TERBUAT — 100% Terpisah dari ChibiQuest ID!)
 
-- **Rekomendasi Nama Channel (pilih 1):**
-  1. **`Manhwa Cinema`** *(singkat, global, langsung jelas niche-nya)*
-  2. **`Seoul Panels Live`** *(nuansa K-Drama + Manhwa)*
-  3. **`Webtoon to Live Action`** *(sangat kuat untuk YouTube Search)*
-- **Bahasa Utama:** **English (Global)** — aktifkan fitur **YouTube Auto-Dubbing / Multi-Language Audio** agar penonton Indonesia, Korea, Spanyol, Jepang, dan Brasil juga bisa menonton dalam bahasa mereka otomatis!
+- **Nama Channel Resmi:** **`Manhwa Live Cinema`**
+- **Handle Resmi:** **`@ManhwaLiveCinema`** (`https://www.youtube.com/@ManhwaLiveCinema`)
+- **Channel ID:** `UC2gQ65WPpINlQaCXFIg1UUw`
+- **Akun Google Pemilik:** `cahyaseptiawan.live@gmail.com`
+- **URL Studio:** `https://studio.youtube.com/channel/UC2gQ65WPpINlQaCXFIg1UUw`
+- **Bahasa Utama:** **English (United States)** — aktifkan fitur **YouTube Auto-Dubbing / Multi-Language Audio** agar penonton Indonesia, Korea, Spanyol, Jepang, dan Brasil juga bisa menonton dalam bahasa mereka otomatis!
 - **Deskripsi Channel (Siap-Tempel):**
   ```text
   Bringing iconic Manhwa & Webtoon stories to life as cinematic Korean Live-Action AI films.
