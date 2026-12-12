@@ -11,7 +11,9 @@ Studio **terpisah 100%** (tidak dicampur dengan `arcadia-shorts-studio`) khusus 
 ```text
 manhwa-live-action-studio/
 ├── PROGRESS.md                             # WAJIB BACA: Checklist [x] sudah / [ ] belum & tracker 28 scene
+├── CHARACTER-LOCK-GUIDE.md                 # WAJIB BACA AI GRATIS: 5 aturan kunci wajah/rambut agar tidak berubah!
 ├── CHANNEL-BLUEPRINT.md                    # Strategi channel baru bersih, warm-up anti-sandbox & aturan copyright
+├── Video Manual/                           # Klip video bergerak MP4 terpisah (01.mp4 - 05.mp4 sudah jadi!)
 ├── characters/
 │   ├── ELECEED-EP01-CAST.md                # Character Lock Bible (Locked Cast Block + ARRI Alexa cinema lock)
 │   ├── ref_jiwoo.jpg                       # Master Ref Aktor Seo Jiwoo (WAJIB dilampirkan saat generate!)
