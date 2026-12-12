@@ -36,45 +36,45 @@ SCENE_SPECS = {
         "ref": None,
         "motion": (
             "In a single unbroken shot with no scene cuts, use this image as the starting frame. "
-            "Slow cinematic drone push-in forward toward the rain-drenched Seoul skyscraper rooftop as heavy midnight rain falls diagonally through neon mist; "
-            "a violent flash of electric-blue lightning illuminates the storm clouds and reflects off wet glass towers. "
-            "Natural 24fps movie motion. Sound design: deep atmospheric thunder rumble and heavy pouring rain. No dialogue."
+            "Camera angle: high wide aerial establishing shot smoothly descending and pushing forward toward the rain-soaked Seoul skyscraper rooftop directly below the lightning strike. "
+            "Heavy midnight rain falls diagonally through neon-lit mist as a brilliant electric-blue lightning bolt flashes across dark storm clouds and illuminates the wet rooftop ahead—setting up an exact continuity cut down onto that rooftop. "
+            "Natural 24fps Netflix cinema motion. Sound design: deep atmospheric thunder rumble and heavy pouring rain. No dialogue."
         ),
     },
     2: {
         "ref": "ref_kayden_human.jpg",
         "motion": (
-            "In a single unbroken shot with no scene cuts, use the first image as the starting frame and keep the character appearance consistent with the second reference image. "
-            "Slow dramatic camera dolly-in toward the tall black-haired Korean man in the black wool trench coat; heavy rain falls across his wet half-up black hair and shoulders, "
-            "wind whips his loose dark hair strands and coat hem dramatically, his glowing electric-blue eyes narrow with proud defiance as crackling blue-and-gold lightning sparks dance along his collar and black-gloved fingertips. "
-            "Hyper-realistic 24fps Korean drama cinema motion. Sound design: pouring rain, sharp electric crackle, distant thunder. No dialogue."
+            "In a single unbroken shot with no scene cuts, use the first image as the starting frame and keep the character face, long wet black half-up hair, and black wool trench coat consistent with the second reference image. "
+            "Camera angle: eye-level medium-wide shot smoothly transitioning into a slow dramatic dolly-in toward Kayden on the flooded Seoul rooftop from Scene 1. "
+            "Heavy rain splashes off his coat shoulders and puddles while wind whips loose strands of his black hair; his glowing electric-blue eyes narrow and subtly glance off-screen to the right (eyeline match for approaching enemies) as sharp blue-and-gold lightning sparks crackle along his collar and black-gloved fingertips. "
+            "Hyper-realistic 24fps K-Drama cinema motion. Sound design: pouring rain, sharp electric crackle, distant thunder. No dialogue."
         ),
     },
     3: {
         "ref": "ref_kayden_human.jpg",
         "motion": (
-            "In a single unbroken shot with no scene cuts, use the first image as the starting frame and keep the black-haired Korean man on the left consistent with the second reference image. "
-            "Slow tense lateral tracking camera movement across the flooded Seoul rooftop; heavy rain splashes violently off puddles as the three dark-coated enemy figures step forward menacingly "
-            "while Kayden shifts his combat stance, raising his left hand as bright blue electric arcs surge violently brighter around his gloved fingers. "
-            "Hyper-realistic 24fps movie motion. Sound design: heavy rain on concrete, rising electric hum and sparks. No dialogue."
+            "In a single unbroken shot with no scene cuts, use the first image as the starting frame and keep the black-haired Korean man on frame-left consistent with the second reference image. "
+            "Camera angle: wide cinematic standoff two-shot with a slow tense lateral tracking arc circling slightly right across the flooded rooftop, matching Kayden's eyeline from the previous shot toward the three shadowy dark-coated pursuers on frame-right. "
+            "Heavy rain hammers the puddles as the three silhouetted enemies step forward slightly wreathed in dark crimson-violet mist, while Kayden lowers his center of gravity and charges bright electric-blue arcs violently around his raised left gloved hand—building directly into an attack. "
+            "Hyper-realistic 24fps movie motion. Sound design: pouring rain on concrete, intensifying high-voltage electric hum and sparks. No dialogue."
         ),
     },
     4: {
         "ref": "ref_kayden_human.jpg",
         "motion": (
             "In a single unbroken shot with no scene cuts, use the first image as the starting frame and keep the black-haired Korean man consistent with the second reference image. "
-            "Dynamic handheld action camera push-in as Kayden thrusts his outstretched hand forward, unleashing a blinding roaring shockwave of realistic blue-and-white lightning across the flooded midnight rooftop; "
-            "raindrops vaporize into glowing steam and shattered wet concrete pebbles fly past the lens in dramatic brief slow-motion. "
-            "Hyper-realistic blockbuster VFX motion. Sound design: massive explosive thunderclap and roaring electrical discharge. No dialogue."
+            "Camera angle: dynamic low-angle Dutch-tilt hero action shot pushing in rapidly with subtle handheld energy as a direct action-cut continuation from the standoff charge-up. "
+            "Kayden drives his outstretched hand forward unleashing a roaring blinding bolt of realistic blue-and-white lightning across the flooded midnight rooftop; raindrops flash into glowing steam and shattered wet concrete chunks fly past the lens in dramatic brief slow-motion, culminating in a bright cyan electrical flare. "
+            "Hyper-realistic blockbuster VFX motion. Sound design: massive explosive thunderclap and roaring electrical shockwave. No dialogue."
         ),
     },
     5: {
         "ref": "ref_kayden_human.jpg",
         "motion": (
             "In a single unbroken shot with no scene cuts, use the first image as the starting frame and keep the black-haired Korean man consistent with the second reference image. "
-            "Handheld tracking shot following the wounded tall Korean man in his soaked long black trench coat as he staggers heavily down the narrow rain-slicked neon Seoul alleyway clutching his injured ribs, "
-            "briefly bracing one hand against the wet brick wall while faint dying blue electric sparks crackle and fade from his shoulder. "
-            "Hyper-realistic 24fps Korean thriller motion. Sound design: rain pattering on neon alley asphalt, heavy footsteps in puddles, faint fizzling static. No dialogue."
+            "Camera angle: intimate handheld front-tracking camera moving backward steadily at chest level through a narrow neon-lit rain-drenched Seoul alleyway, matching the aftermath of the rooftop blast. "
+            "Wounded and breathing heavily, Kayden staggers forward clutching his injured ribs in his soaked long black trench coat while steam drifts upward from wet street grates and faint dying blue electric sparks flicker and fade along his coat collar. "
+            "Hyper-realistic 24fps Korean thriller motion. Sound design: rain pattering on alley asphalt, heavy wet footsteps in puddles, faint fizzling static. No dialogue."
         ),
     },
 }
@@ -137,6 +137,7 @@ def sanitize_err(exc: Exception, active_key: str) -> str:
     if active_key and len(active_key) >= 8:
         txt = txt.replace(active_key, "[REDACTED_KEY]")
     txt = re.sub(r"AIza[0-9A-Za-z_\-]{25,}", "[REDACTED_KEY]", txt)
+    txt = re.sub(r"AQ\.[0-9A-Za-z_\-]{20,}", "[REDACTED_KEY]", txt)
     return txt[:450]
 
 
@@ -260,7 +261,7 @@ def main():
             active_key = keys[key_idx]
             client = genai.Client(
                 api_key=active_key,
-                http_options=types.HttpOptions(timeout=args.timeout * 1000),
+                http_options=types.HttpOptions(api_version="v1beta", timeout=args.timeout * 1000),
             )
             try:
                 generate_one_scene(
