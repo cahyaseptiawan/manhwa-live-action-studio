@@ -21,6 +21,12 @@ episodes/**/frames/*
 !characters/ref_kayden_human.jpg
 !characters/ref_kayden_cat.jpg
 
+# Rahasia & API Keys (JANGAN PERNAH PUSH KE GIT!)
+.env
+.env.*
+*api_key*
+*secret*
+
 # Python & OS
 __pycache__/
 *.pyc
