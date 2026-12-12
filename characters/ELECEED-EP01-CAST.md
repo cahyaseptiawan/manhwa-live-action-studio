@@ -12,12 +12,12 @@
 - **File Referensi Visual:** `characters/ref_jiwoo.jpg`
 - **Ciri Permanen (Tidak Boleh Berubah):**
   - Usia & etnis: Remaja laki-laki Korea Selatan usia 17–18 tahun, tampan ramah & polos, rahang lembut, kulit natural (bukan plastik AI).
-  - Rambut: Rambut cokelat gelap pendek agak berantakan alami dengan poni ringan menutupi dahi.
-  - Mata: Mata cokelat gelap hangat dan sangat ekspresif.
+  - Rambut: **Rambut pirang lembut / krem terang (*soft light cream-blonde / sandy blonde*)**, pendek agak fluffy berantakan alami dengan poni ringan menutupi dahi *(sesuai kanon manhwa Eleceed!)*.
+  - Mata: Mata **amber / cokelat madu hangat** berbentuk bulat lembut (*doe-like eyes*) dan sangat ekspresif.
   - Kostum Episode 1: Seragam SMA Korea modern — kemeja putih rapi, dasi navy gelap sedikit longgar, blazer/jaket sekolah abu-abu gelap atau hoodie zip-up abu-abu tua di atas kemeja, membawa tas ransel hitam & kantong plastik berisi makanan kucing.
 - **LOCKED CAST BLOCK (Salin persis):**
   ```text
-  the exact same 18-year-old Korean high school boy "Seo Jiwoo" from the reference image (warm innocent friendly face, natural skin texture, slightly messy dark-brown short hair with soft bangs, expressive dark brown eyes, wearing a realistic Korean high school uniform with a dark charcoal blazer over white dress shirt and loosened navy tie, carrying a black backpack)
+  the exact same 18-year-old Korean high school boy "Seo Jiwoo" from the reference image (warm innocent youthful friendly face, natural skin texture, short fluffy slightly messy soft light cream-blonde hair with soft bangs, expressive warm amber-brown doe-like eyes, wearing a realistic Korean high school uniform with a dark charcoal blazer over white dress shirt and loosened navy tie, carrying a black backpack)
   ```
 
 ---
@@ -27,12 +27,12 @@
 - **File Referensi Visual:** `characters/ref_kayden_human.jpg`
 - **Ciri Permanen (Tidak Boleh Berubah):**
   - Usia & etnis: Pria Korea Selatan dewasa akhir 20-an / awal 30-an, tinggi tegap berwibawa, rahang tegas, tatapan tajam penuh percaya diri & sedikit arogan.
-  - Rambut: Rambut pirang emas agak panjang berantakan tertiup angin hujan (gaya aktor K-Drama action).
-  - Mata: Mata tajam menyala biru-emas saat kekuatan petir aktif.
+  - Rambut: **Rambut panjang hitam pekat kebiruan (*long dark blue-black hair*)**, bergaya **half-up / diikat sebagian di belakang** dengan helaian depan tergerai tertiup angin hujan *(sesuai kanon manhwa Eleceed!)*.
+  - Mata: Mata sipit tajam **abu-abu baja (*narrow sharp grey eyes*)** yang menyala **biru listrik terang (*glowing electric-blue*)** saat kekuatan petir aktif.
   - Kostum Episode 1: Mantel trench coat hitam panjang bergaya K-Drama di atas turtleneck gelap, sedikit basah & lecet oleh hujan dan pertarungan, dengan percikan petir biru keemasan realistis di sekitar tangan/tubuhnya.
 - **LOCKED CAST BLOCK (Salin persis):**
   ```text
-  the exact same charismatic tall Korean man in his late 20s "Kayden" from the reference image (sharp jawline, fierce proud confident gaze, windswept medium-long tousled golden-blonde hair wet from rain, piercing glowing electric-blue eyes, wearing a battle-worn long black wool trench coat over a dark turtleneck, crackling realistic blue-and-gold electric lightning arcs around his hands)
+  the exact same charismatic tall Korean man in his late 20s "Kayden" from the reference image (sharp jawline, pale-natural skin, fierce proud confident gaze, long windswept dark blue-black hair styled half-up with loose strands wet from rain, narrow sharp grey eyes glowing piercing electric-blue, wearing a battle-worn long black wool trench coat over a dark turtleneck, crackling realistic blue-and-gold electric lightning arcs around his hands)
   ```
 
 ---

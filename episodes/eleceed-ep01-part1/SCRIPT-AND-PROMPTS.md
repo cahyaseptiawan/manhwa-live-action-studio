@@ -34,11 +34,11 @@
 - **VO (English):** *"And at the very top of that hidden world stands one feared name: Kayden."*
 - **Keyframe Prompt (16:9):**
   ```text
-  Dramatic medium close-up of the exact same charismatic tall Korean man in his late 20s "Kayden" from the reference image (sharp jawline, fierce proud confident gaze, windswept medium-long tousled golden-blonde hair wet from rain, piercing glowing electric-blue eyes, wearing a battle-worn long black wool trench coat over a dark turtleneck), standing alone on a flooded Seoul rooftop at night with tiny blue electric sparks crackling off his damp coat collar, reflections of city neon on rain puddles. ARRI Alexa 35mm anamorphic lens, Netflix Korean action fantasy cinema, natural film grain, 16:9 widescreen, no text, no watermark.
+  Dramatic medium close-up of the exact same charismatic tall Korean man in his late 20s "Kayden" from the reference image (sharp jawline, fierce proud confident gaze, long windswept dark blue-black hair styled half-up with loose wet strands from rain, narrow sharp eyes glowing electric-blue, wearing a battle-worn long black wool trench coat over a dark turtleneck), standing alone on a flooded Seoul rooftop at night with tiny blue electric sparks crackling off his damp coat collar, reflections of city neon on rain puddles. ARRI Alexa 35mm anamorphic lens, Netflix Korean action fantasy cinema, natural film grain, 16:9 widescreen, no text, no watermark.
   ```
 - **Motion Prompt (I2V):**
   ```text
-  Slow dramatic camera dolly-in toward Kayden's face; heavy rain droplets fall across his hair and black trench coat, wind whips his blonde hair and coat hem dramatically, his electric-blue eyes narrow with proud defiance as crackling blue lightning sparks dance along his collar and fingertips. Hyper-realistic live-action K-Drama motion.
+  Slow dramatic camera dolly-in toward Kayden's face; heavy rain droplets fall across his long dark blue-black hair and black trench coat, wind whips his loose black hair strands and coat hem dramatically, his glowing electric-blue eyes narrow with proud defiance as crackling blue lightning sparks dance along his collar and fingertips. Hyper-realistic live-action K-Drama motion.
   ```
 
 ### Scene 03 (`0:12–0:18` | 6s) — Surrounded by Shadowy Awakened Pursuers
@@ -99,7 +99,7 @@
 - **VO (English):** *"Bleeding out and cornered, Kayden had only one desperate trick left—a technique he had never tested."*
 - **Keyframe Prompt (16:9):**
   ```text
-  Close-up tense cinematic shot of the exact same Korean man "Kayden" from the reference image kneeling behind stacked wet cardboard boxes in a dark steaming Seoul alley at night, rainwater dripping down his bruised face, golden-blonde hair stuck to his forehead, his piercing blue eyes flashing fiercely as he clenches his fist tightly. ARRI Alexa 35mm anamorphic, Netflix Korean fantasy drama cinematography, 16:9 widescreen, no text, no watermark.
+  Close-up tense cinematic shot of the exact same Korean man "Kayden" from the reference image kneeling behind stacked wet cardboard boxes in a dark steaming Seoul alley at night, rainwater dripping down his bruised face, wet strands of his long dark blue-black hair stuck to his forehead, his narrow sharp eyes flashing piercing electric-blue as he clenches his fist tightly. ARRI Alexa 35mm anamorphic, Netflix Korean fantasy drama cinematography, 16:9 widescreen, no text, no watermark.
   ```
 - **Motion Prompt (I2V):**
   ```text
@@ -164,7 +164,7 @@
 - **VO (English):** *"Just two blocks away, an ordinary high school boy was finishing his nightly routine."*
 - **Keyframe Prompt (16:9):**
   ```text
-  Warm cinematic Korean drama establishing shot at night: the exact same 18-year-old Korean high school boy "Seo Jiwoo" from the reference image (dark charcoal school blazer over white shirt, loosened navy tie, black backpack, warm innocent smile) steps out from a warmly glowing Seoul neighborhood convenience store carrying a white plastic bag filled with cans of cat food and a clear umbrella as the rain softens to a light drizzle. ARRI Alexa 35mm anamorphic lens, golden warm glow vs cool wet street, 16:9 widescreen, no text, no watermark.
+  Warm cinematic Korean drama establishing shot at night: the exact same 18-year-old Korean high school boy "Seo Jiwoo" from the reference image (soft light cream-blonde short fluffy hair, warm amber-brown eyes, dark charcoal school blazer over white shirt, loosened navy tie, black backpack, warm innocent smile) steps out from a warmly glowing Seoul neighborhood convenience store carrying a white plastic bag filled with cans of cat food and a clear umbrella as the rain softens to a light drizzle. ARRI Alexa 35mm anamorphic lens, golden warm glow vs cool wet street, 16:9 widescreen, no text, no watermark.
   ```
 - **Motion Prompt (I2V):**
   ```text
@@ -354,7 +354,7 @@
 - **VO (English):** *"Jiwoo froze dead in his tracks—dropping the blanket onto the floor."*
 - **Keyframe Prompt (16:9):**
   ```text
-  Dramatic high-tension Korean drama close-up: the exact same 18-year-old Korean high school boy "Seo Jiwoo" from the reference image whips around in total wide-eyed jaw-dropped shock, his face lit half in warm apartment shadows and half in sudden flickering cyan electric light from off-screen, hands frozen mid-air as a folded blanket slips from his grasp. ARRI Alexa 35mm anamorphic, cinematic lens flare, 16:9 widescreen, no text, no watermark.
+  Dramatic high-tension Korean drama close-up: the exact same 18-year-old Korean high school boy "Seo Jiwoo" from the reference image (soft light cream-blonde messy hair, warm amber-brown eyes wide in shock) whips around in total wide-eyed jaw-dropped shock, his face lit half in warm apartment shadows and half in sudden flickering cyan electric light from off-screen, hands frozen mid-air as a folded blanket slips from his grasp. ARRI Alexa 35mm anamorphic, cinematic lens flare, 16:9 widescreen, no text, no watermark.
   ```
 - **Motion Prompt (I2V):**
   ```text

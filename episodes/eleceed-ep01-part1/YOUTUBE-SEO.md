@@ -59,7 +59,7 @@ eleceed, eleceed live action, eleceed episode 1, eleceed movie, eleceed kdrama, 
 
 ### Thumbnail #1 *(Rekomendasi Utama — Split Dramatic Contrast!)*
 ```text
-Hyper-realistic 16:9 YouTube cinematic movie thumbnail poster, Netflix Korean action fantasy live-action drama style. Dramatic diagonal split composition: on the left side in stormy rainy midnight lighting stands the charismatic Korean man "Kayden" in a black trench coat with glowing electric-blue eyes and dazzling realistic blue lightning crackling around him; on the right side in warm glowing Seoul alley lighting, the innocent 18-year-old Korean high school boy "Seo Jiwoo" holds the hyper-realistic chubby fluffy orange-and-white tabby cat glaring fiercely with glowing golden-blue eyes. Ultra sharp, vibrant teal-and-orange Hollywood color grading, leave clean upper-left sky space for big bold title text, strictly no text in image, no watermark.
+Hyper-realistic 16:9 YouTube cinematic movie thumbnail poster, Netflix Korean action fantasy live-action drama style. Dramatic diagonal split composition: on the left side in stormy rainy midnight lighting stands the charismatic Korean man "Kayden" (long windswept dark blue-black hair styled half-up, black trench coat, glowing electric-blue eyes) with dazzling realistic blue lightning crackling around him; on the right side in warm glowing Seoul alley lighting, the innocent 18-year-old Korean high school boy "Seo Jiwoo" (short fluffy soft light cream-blonde hair, warm amber-brown eyes, Korean school uniform) holds the hyper-realistic chubby fluffy orange-and-white tabby cat glaring fiercely with glowing golden-blue eyes. Ultra sharp, vibrant teal-and-orange Hollywood color grading, leave clean upper-left sky space for big bold title text, strictly no text in image, no watermark.
 ```
 *Tambahkan teks di Canva/CapCut (maks 2–3 kata besar putih-kuning):* **`ELECEED`** + badge kecil **`LIVE ACTION • EP 1`**
 
@@ -71,5 +71,5 @@ Hyper-realistic 16:9 blockbuster movie thumbnail close-up: a real-life chubby fl
 
 ### Thumbnail #3 *(Momen Pertemuan di Gang Hujan)*
 ```text
-Hyper-realistic 16:9 Korean drama movie poster thumbnail: an 18-year-old Korean high school boy crouching under a clear umbrella in a neon-lit rainy Seoul alleyway reaching out gently toward a wet chubby orange tabby cat whose eyes glow faintly with blue lightning sparks. Emotional cinematic teal-and-amber lighting, ultra sharp, strictly no text, no watermark.
+Hyper-realistic 16:9 Korean drama movie poster thumbnail: an 18-year-old Korean high school boy with short fluffy soft light cream-blonde hair crouching under a clear umbrella in a neon-lit rainy Seoul alleyway reaching out gently toward a wet chubby orange tabby cat whose eyes glow faintly with blue lightning sparks. Emotional cinematic teal-and-amber lighting, ultra sharp, strictly no text, no watermark.
 ```

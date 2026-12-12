@@ -25,8 +25,8 @@
 ### Episode 1 (Part 1): *ELECEED — "The Lightning Cat"*
 - [x] **Character Lock Bible (3 Aktor K-Drama Realistis)** di [`characters/ELECEED-EP01-CAST.md`](characters/ELECEED-EP01-CAST.md) — *(Antigravity, 13 Des 2026)*
 - [x] **3 Gambar Referensi Master Character Lock** sudah digenerate, lolos cek visual, dan **tersimpan langsung di repo** agar semua AI memakai wajah & kucing yang sama persis:
-  - [x] [`characters/ref_jiwoo.jpg`](characters/ref_jiwoo.jpg) — Seo Jiwoo (remaja SMA Korea, 16:9 ARRI Alexa look)
-  - [x] [`characters/ref_kayden_human.jpg`](characters/ref_kayden_human.jpg) — Kayden wujud manusia (trench coat hitam, mata biru petir, hujan malam Seoul)
+  - [x] [`characters/ref_jiwoo.jpg`](characters/ref_jiwoo.jpg) — Seo Jiwoo (**rambut pirang lembut / light cream-blonde** & mata amber-cokelat sesuai kanon Eleceed, 16:9 ARRI Alexa look)
+  - [x] [`characters/ref_kayden_human.jpg`](characters/ref_kayden_human.jpg) — Kayden wujud manusia (**rambut panjang hitam pekat kebiruan half-up**, mata biru petir, trench coat hitam sesuai kanon Eleceed)
   - [x] [`characters/ref_kayden_cat.jpg`](characters/ref_kayden_cat.jpg) — Kayden wujud kucing oren gendut fotorealistis (tatapan sombong berwibawa)
 - [x] **Skrip Film 5 Babak + 28 Prompt Keyframe (16:9) + 28 Motion Prompt (I2V)** untuk Veo 3 / Google Flow / Kling AI / Hailuo AI di [`episodes/eleceed-ep01-part1/SCRIPT-AND-PROMPTS.md`](episodes/eleceed-ep01-part1/SCRIPT-AND-PROMPTS.md) — *(Antigravity, 13 Des 2026)*
 - [x] **Paket SEO YouTube Global + Chapters + Tags + 3 Prompt Thumbnail High-CTR** di [`episodes/eleceed-ep01-part1/YOUTUBE-SEO.md`](episodes/eleceed-ep01-part1/YOUTUBE-SEO.md) — *(Antigravity, 13 Des 2026)*
