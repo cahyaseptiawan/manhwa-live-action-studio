@@ -1,5 +1,4 @@
-# Media & render cache (jangan push file video/audio berat selain Video Manual!)
-*.mp4
+# Media & render cache (file kerja sementara & audio lokal jangan menumpuk!)
 *.mov
 *.mkv
 *.avi
@@ -9,14 +8,14 @@
 *.aac
 *.flac
 
-# Folder kerja & klip render sementara
+# Folder kerja sementara
 **/_work_cinema/
-**/clips/
-episodes/**/clips/*
 
-# Izinkan folder Video Manual (klip MP4 pilihan user) & Keyframe JPG + 3 Ref Aktor ikut repo!
+# Video & Foto yang SUDAH JADI ikut di-upload ke GitHub (agar penyimpanan PC ringan & bisa diakses AI lain!)
 !Video Manual/
 !Video Manual/*.mp4
+!episodes/eleceed-ep01-full/clips/
+!episodes/eleceed-ep01-full/clips/*.mp4
 !characters/ref_jiwoo.jpg
 !characters/ref_kayden_human.jpg
 !characters/ref_kayden_cat.jpg
