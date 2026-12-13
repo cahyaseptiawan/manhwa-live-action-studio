@@ -10,21 +10,22 @@ Studio **terpisah 100%** (tidak dicampur dengan `arcadia-shorts-studio`) khusus 
 
 ```text
 manhwa-live-action-studio/
-├── PROGRESS.md                             # WAJIB BACA: Checklist [x] sudah / [ ] belum & tracker 28 scene
+├── PROGRESS.md                             # WAJIB BACA: Checklist [x] sudah / [ ] belum & tracker episode
+├── CINEMATOGRAPHY-RULES.md                 # WAJIB BACA: 8 sudut kamera anti-depan + panduan Dialog & Lip-Sync!
 ├── CHARACTER-LOCK-GUIDE.md                 # WAJIB BACA AI GRATIS: 5 aturan kunci wajah/rambut agar tidak berubah!
-├── CHANNEL-BLUEPRINT.md                    # Strategi channel baru bersih, warm-up anti-sandbox & aturan copyright
-├── Video Manual/                           # Klip video bergerak MP4 terpisah (01.mp4 - 05.mp4 sudah jadi!)
+├── CHANNEL-BLUEPRINT.md                    # Strategi channel Manhwa Live Cinema (@ManhwaLiveCinema) & copyright
+├── YOUTUBE-CHANNEL-SEO-RESEARCH.md         # Riset SEO live 2026-2027 (English + Korea native)
+├── Video Manual/                           # Klip video bergerak MP4 terpisah (arsip batch awal 01–05.mp4)
 ├── characters/
-│   ├── ELECEED-EP01-CAST.md                # Character Lock Bible (Locked Cast Block + ARRI Alexa cinema lock)
+│   ├── ELECEED-EP01-CAST.md                # Character Lock Bible (Jiwoo pirang lembut, Kayden hitam half-up, Kucing oren)
 │   ├── ref_jiwoo.jpg                       # Master Ref Aktor Seo Jiwoo (WAJIB dilampirkan saat generate!)
 │   ├── ref_kayden_human.jpg                # Master Ref Aktor Kayden Manusia (WAJIB dilampirkan!)
 │   └── ref_kayden_cat.jpg                  # Master Ref Kayden Kucing Oren Realistis (WAJIB dilampirkan!)
 └── episodes/
-    └── eleceed-ep01-part1/
-        ├── SCRIPT-AND-PROMPTS.md           # Skrip 5 babak + 28 Keyframe Prompt 16:9 + 28 I2V Motion Prompt
-        ├── YOUTUBE-SEO.md                  # Judul high-CTR, Deskripsi, Chapters, Tags & 3 Prompt Thumbnail
-        ├── assemble_cinema.py              # Skrip rakit 28 klip MP4 bergerak -> Film 1080p 24fps + VO + SFX + SRT
-        └── eleceed-ep01-part1-1080p-24fps.srt  # Subtitle English siap upload YouTube CC
+    ├── eleceed-ep01-full/                  # VERSI UTAMA (8 Menit | 80 Scene | Full Dialog & Lip-Sync | 8 Sudut Kamera!)
+    │   ├── SCREENPLAY-8MIN-80SCENES.md     # Naskah film lengkap 8 babak (80 scene rapat tanpa skip + Lip-Sync!)
+    │   └── generate_dialogue_audio.py      # Generator MP3 suara terpisah per tokoh (Kayden/Jiwoo/Pursuer) utk Lip-Sync
+    └── eleceed-ep01-part1/                 # Versi pilot awal 28 scene (arsip + aset frames/scene_01..10.jpg yg bisa direuse)
 ```
 
 ---

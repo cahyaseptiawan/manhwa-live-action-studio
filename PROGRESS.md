@@ -12,7 +12,7 @@
 | Item | Status | PIC / Pemilik | Keterangan |
 |---|---|---|---|
 | **Repo Terpisah Khusus Live-Action** | **SELESAI** | Antigravity | 100% terpisah dari `arcadia-shorts-studio` (ChibiQuest ID) |
-| **Episode Aktif:** `eleceed-ep01-part1` | **SIAP PRODUKSI VISUAL (I2V)** | Antigravity → AI Video / Muse AI | Skrip, 28 prompt, 3 aktor terkunci, VO/SRT & skrip assembly sudah selesai; tinggal generate 28 keyframe + 28 klip bergerak MP4 |
+| **Episode Aktif (v2 FULL 8 MENIT):** `eleceed-ep01-full` | **NASKAH 80 SCENE SIAP — PRODUKSI SUDUT KAMERA BERAGAM + LIP-SYNC** | Antigravity → Produksi Visual & Lip-Sync | Diupgrade dari 28 scene (3 mnt tanpa dialog) → **80 scene berkesinambungan (±8 menit 35 dtk)** dengan **8 sudut kamera bergantian (anti-depan!)**, **60 baris dialog antar tokoh + Lip-Sync**, dan tanpa skip cerita! |
 | **Channel YouTube Baru (Bersih 1 Niche)** | **TERBUAT + SEO LENGKAP** | Antigravity + Yahana | **`Manhwa Live Cinema`** (`@ManhwaLiveCinema`, ID `UC2gQ65WPpINlQaCXFIg1UUw`, email `cahyaseptiawan.live@gmail.com`) — tinggal verifikasi HP (Fitur Menengah), pasang Avatar/Banner, & warm-up 2 hari! |
 
 ---
@@ -23,7 +23,14 @@
 - [x] **Struktur repo terpisah** khusus Long-Form 16:9 Manhwa Live-Action AI Cinema (`README.md`, `.gitignore`, `PROGRESS.md`) — *(Antigravity, 13 Des 2026)*
 - [x] **Blueprint Channel Baru & Aturan Anti-Copyright** di [`CHANNEL-BLUEPRINT.md`](CHANNEL-BLUEPRINT.md) (branding, bio English, checklist warm-up 2–3 hari, kebijakan Fan-Made bebas panel Webtoon) — *(Antigravity, 13 Des 2026)*
 
-### Episode 1 (Part 1): *ELECEED — "The Lightning Cat"*
+### Episode 1 FULL PILOT v2 (8 Menit | 80 Scene | Full Dialog & Lip-Sync)
+- [x] **Aturan Sinematografi Anti-Front-Shot & Lip-Sync** di [`CINEMATOGRAPHY-RULES.md`](CINEMATOGRAPHY-RULES.md) (rotasi 8 sudut kamera: `WIDE-EST`, `OTS`, `SIDE-90`, `LOW-UP`, `HIGH-DOWN`, `POV`, `ECU`, `3/4-OFF` — dilarang 2 shot depan berurutan!) — *(Antigravity, 13 Des 2026)*
+- [x] **Naskah Lengkap 8 Babak (80 Scene Berkesinambungan, ±8:35)** di [`episodes/eleceed-ep01-full/SCREENPLAY-8MIN-80SCENES.md`](episodes/eleceed-ep01-full/SCREENPLAY-8MIN-80SCENES.md) — mencakup duel dialog atap, transformasi & pantulan genangan, penyelamatan anak kucing kecepatan super Jiwoo, adegan apartemen penuh, debat kucing berbicara, hingga pengejar datang di depan pintu! — *(Antigravity, 13 Des 2026)*
+- [x] **Generator Audio Dialog Per Tokoh Siap Lip-Sync** di [`episodes/eleceed-ep01-full/generate_dialogue_audio.py`](episodes/eleceed-ep01-full/generate_dialogue_audio.py) (suara berbeda untuk Kayden, Kayden Batin, Seo Jiwoo, dan Pengejar — siap upload langsung ke Kling Lip-Sync / Veo 3 / Hedra!) — *(Antigravity, 13 Des 2026)*
+- [ ] **Generate Keyframe 16:9 Beragam Sudut Kamera (80 Scene)** di `episodes/eleceed-ep01-full/frames/` *(Catatan reuse: 6 foto sudut non-depan yang sudah bagus dari `eleceed-ep01-part1/frames/` bisa langsung dipakai ulang: `scene_01→Sc 01`, `scene_04→Sc 08`, `scene_06→Sc 13`, `scene_08→Sc 16`, `scene_09→Sc 17`, `scene_10→Sc 18`!)*
+- [ ] **Generate 80 Klip Video Bergerak + Lip-Sync** sesuai ucapan dialog (`Video Manual/` atau `episodes/eleceed-ep01-full/clips/`) — **JANGAN digabung dulu sebelum seluruh 80 klip selesai!**
+
+### Arsip Pilot Awal (28 Scene) & Aset Reusable:
 - [x] **Character Lock Bible (3 Aktor K-Drama Realistis)** di [`characters/ELECEED-EP01-CAST.md`](characters/ELECEED-EP01-CAST.md) — *(Antigravity, 13 Des 2026)*
 - [x] **3 Gambar Referensi Master Character Lock** sudah digenerate, lolos cek visual, dan **tersimpan langsung di repo** agar semua AI memakai wajah & kucing yang sama persis:
   - [x] [`characters/ref_jiwoo.jpg`](characters/ref_jiwoo.jpg) — Seo Jiwoo (**rambut pirang lembut / light cream-blonde** & mata amber-cokelat sesuai kanon Eleceed, 16:9 ARRI Alexa look)
