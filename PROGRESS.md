@@ -34,7 +34,7 @@
 - [x] **Skrip Assembly Otomatis 1080p 24fps (`assemble_cinema.py`)** di [`episodes/eleceed-ep01-part1/assemble_cinema.py`](episodes/eleceed-ep01-part1/assemble_cinema.py) (sudah diuji `py_compile` + `--vo-only` sukses: **191,96 detik / 3 menit 12 detik**) — *(Antigravity, 13 Des 2026)*
 - [x] **File Subtitle Bahasa Inggris (`.srt`)** siap upload YouTube CC di [`episodes/eleceed-ep01-part1/eleceed-ep01-part1-1080p-24fps.srt`](episodes/eleceed-ep01-part1/eleceed-ep01-part1-1080p-24fps.srt) — *(Antigravity, 13 Des 2026)*
 - [x] **Skrip Generator Keyframe (`generate_frames_gemini.py`) & Generator Video (`generate_i2v_gemini.py`)** (butuh Gemini API Paid Tier / billing aktif) — *(Antigravity, 13 Des 2026)*
-- [x] **5 Keyframe Start-Frame 16:9 Scene 01–05** sudah digenerate, lolos QC kanon Kayden, dan tersimpan di repo (`episodes/eleceed-ep01-part1/frames/scene_01..05.jpg`) — *(Antigravity, 13 Des 2026)*
+- [x] **10 Keyframe Start-Frame 16:9 Scene 01–10** sudah digenerate, lolos QC ketat kanon Kayden (manusia hitam half-up & kucing oren gendut), dan tersimpan di repo (`episodes/eleceed-ep01-part1/frames/scene_01..10.jpg`) — *(Antigravity, 13 Des 2026)*
 - [x] **5 Klip Video Bergerak Scene 01–05** sudah dibuat manual oleh Yahana & dipindahkan rapi ke folder **`Video Manual/01.mp4` s.d. `Video Manual/05.mp4`** *(JANGAN digabung jadi 1 dulu sampai semua 28 scene selesai!)* — *(Yahana + Antigravity, 13 Des 2026)*
 
 ---
@@ -82,11 +82,11 @@
 | 03 | Act 1: Surrounded on Rooftop | `ref_kayden_human.jpg` | `[x]` | `[x]` | Video selesai: `Video Manual/03.mp4` |
 | 04 | Act 1: Lightning Climax Clash | `ref_kayden_human.jpg` | `[x]` | `[x]` | Video selesai: `Video Manual/04.mp4` |
 | 05 | Act 1: Falling Into Neon Alley | `ref_kayden_human.jpg` | `[x]` | `[x]` | Video selesai: `Video Manual/05.mp4` |
-| 06 | Act 1: Pursuers Closing In | *(siluet)* | `[ ]` | `[ ]` | — |
-| 07 | Act 2: Cornered Behind Boxes | `ref_kayden_human.jpg` | `[ ]` | `[ ]` | — |
-| 08 | Act 2: Lightning Cocoon VFX | `ref_kayden_human.jpg` | `[ ]` | `[ ]` | — |
-| 09 | Act 2: Smoke Clears — Orange Cat | `ref_kayden_cat.jpg` | `[ ]` | `[ ]` | — |
-| 10 | Act 2: Proud Cat Sees His Paws | `ref_kayden_cat.jpg` | `[ ]` | `[ ]` | — |
+| 06 | Act 1: Pursuers Closing In | *(siluet)* | `[x]` | `[ ]` | Keyframe 16:9 lolos QC (`frames/scene_06.jpg`, gang sama dgn Scene 05) |
+| 07 | Act 2: Cornered Behind Boxes | `ref_kayden_human.jpg` | `[x]` | `[ ]` | Keyframe 16:9 lolos QC (`frames/scene_07.jpg`, wajah/rambut hitam half-up terkunci) |
+| 08 | Act 2: Lightning Cocoon VFX | `ref_kayden_human.jpg` | `[x]` | `[ ]` | Keyframe 16:9 lolos QC (`frames/scene_08.jpg`, pusaran petir biru-emas) |
+| 09 | Act 2: Smoke Clears — Orange Cat | `ref_kayden_cat.jpg` | `[x]` | `[ ]` | Keyframe 16:9 lolos QC (`frames/scene_09.jpg`, kucing oren + asap biru statis) |
+| 10 | Act 2: Proud Cat Sees His Paws | `ref_kayden_cat.jpg` | `[x]` | `[ ]` | Keyframe 16:9 lolos QC (`frames/scene_10.jpg`, kucing tatap cakar putihnya) |
 | 11 | Act 2: Collapsing in Rain | `ref_kayden_cat.jpg` | `[ ]` | `[ ]` | — |
 | 12 | Act 3: Convenience Store Night | `ref_jiwoo.jpg` | `[ ]` | `[ ]` | — |
 | 13 | Act 3: Feeding Stray Cats | `ref_jiwoo.jpg` | `[ ]` | `[ ]` | — |
