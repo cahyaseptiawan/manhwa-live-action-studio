@@ -22,6 +22,8 @@ episodes/**/clips/*
 !characters/ref_kayden_cat.jpg
 !episodes/eleceed-ep01-part1/frames/
 !episodes/eleceed-ep01-part1/frames/*.jpg
+!episodes/eleceed-ep01-full/frames/
+!episodes/eleceed-ep01-full/frames/*.jpg
 
 # Rahasia & API Keys (JANGAN PERNAH PUSH KE GIT!)
 .env
