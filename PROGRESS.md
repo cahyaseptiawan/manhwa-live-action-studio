@@ -14,7 +14,7 @@
 | **3 Master Referensi Aktor** | **3 / 3 (`100%`)** | `characters/ref_jiwoo.jpg` (pirang lembut), `ref_kayden_human.jpg` (hitam panjang half-up), `ref_kayden_cat.jpg` (kucing oren gendut) |
 | **Naskah Full Dialog & Lip-Sync** | **80 / 80 (`100%`)** | [`episodes/eleceed-ep01-full/SCREENPLAY-8MIN-80SCENES.md`](episodes/eleceed-ep01-full/SCREENPLAY-8MIN-80SCENES.md) + [`CINEMATOGRAPHY-RULES.md`](CINEMATOGRAPHY-RULES.md) |
 | **Audio Dialog Per Tokoh (Lokal)** | **60 / 60 (`100%`)** | `episodes/eleceed-ep01-full/dialogue_audio/` (suara Kayden, Kayden Batin, Jiwoo, Pengejar siap Lip-Sync) |
-| **Foto Keyframe 16:9 di GitHub** | **18 / 80 (`22,5%`)** | **Act 1 LENGKAP 10/10 (`01–10`)** + Act 2 `8/10` (`11–14, 16–18, 20`) — tersimpan di `episodes/eleceed-ep01-full/frames/` |
+| **Foto Keyframe 16:9 di GitHub** | **24 / 80 (`30,0%`)** | **Act 1 LENGKAP 10/10 (`01–10`)** + **Act 2 LENGKAP 10/10 (`11–20`)** + **Act 3 `4/12` (`21–24` Jiwoo!)** — tersimpan di `episodes/eleceed-ep01-full/frames/` |
 | **Video Bergerak Veo 3.1 di GitHub** | **5 / 80 (`6,25%`)** | **Batch 1 LENGKAP 5/5 (`01–05`)** — 720p · 24fps · 8s + Audio/Lip-Sync, tersimpan di `episodes/eleceed-ep01-full/clips/` |
 
 ---
@@ -51,29 +51,29 @@
 | 09 | `SIDE-90` | Siluet samping melompat melewati tepi atap gedung | `[x]` | `[ ]` | Foto siap di GitHub & Flow → **Prioritas Video Batch 2!** |
 | 10 | `HIGH-DOWN` | Pemimpin Pengejar menatap gang neon di bawah | `[x]` | `[ ]` | Foto siap di GitHub & Flow → **Prioritas Video Batch 2!** |
 
-### ACT 2 — Desperate Alley Transformation (`1:06–2:12` | Foto: **8/10** | Video: **0/10**)
+### ACT 2 — Desperate Alley Transformation (`1:06–2:12` | Foto: **10/10 LENGKAP!** | Video: **0/10**)
 | Scene | Sudut Kamera | Deskripsi Singkat | Foto (GitHub) | Video (GitHub) | Status / Catatan |
 |---:|---|---|---:|---:|---|
 | 11 | `SIDE-90` | Kayden terhuyung menyamping di gang bata neon | `[x]` | `[ ]` | Foto siap di GitHub (`frames/scene_11.jpg`) |
 | 12 | `ECU` | Tetes darah & percikan listrik biru ke genangan | `[x]` | `[ ]` | Foto siap di GitHub (`frames/scene_12.jpg`) |
 | 13 | `LOW-UP` | Sepatu pengejar injak genangan di mulut gang | `[x]` | `[ ]` | Foto siap di GitHub (`frames/scene_13.jpg`) |
 | 14 | `3/4-OFF` | Kayden bersembunyi balik kardus + senter pengejar | `[x]` | `[ ]` | Foto siap di GitHub (`frames/scene_14.jpg`) |
-| 15 | `OTS` | Belakang bahu Kayden → senter mendekat + kepalan petir | `[ ]` | `[ ]` | **Belum ada foto** — masuk batch foto otomatis berikutnya |
+| 15 | `OTS` | Belakang bahu Kayden → senter mendekat + kepalan petir | `[x]` | `[ ]` | Foto siap di GitHub (`frames/scene_15.jpg`, nyambung Sc 14!) |
 | 16 | `WIDE-EST` | Pusaran petir biru-emas transformasi menyusut | `[x]` | `[ ]` | Foto siap di GitHub (`frames/scene_16.jpg`) |
 | 17 | `HIGH-DOWN` | Asap biru menipis → Kucing oren Kayden muncul! | `[x]` | `[ ]` | Foto siap di GitHub (`frames/scene_17.jpg`) |
 | 18 | `POV` | Kucing angkat cakar putih mungilnya dengan syok | `[x]` | `[ ]` | Foto siap di GitHub (`frames/scene_18.jpg`) |
-| 19 | `ECU` | Pantulan datar kucing di genangan air hujan | `[ ]` | `[ ]` | **Belum ada foto** (draft 1 ditolak QC) — batch foto berikutnya |
+| 19 | `ECU` | Pantulan datar kucing di genangan air hujan | `[x]` | `[ ]` | Foto siap di GitHub (`frames/scene_19.jpg`, pantulan datar asli!) |
 | 20 | `SIDE-90` | Kucing di kardus kiri + cahaya minimarket di kanan | `[x]` | `[ ]` | Foto siap di GitHub (`frames/scene_20.jpg`) |
 
-### ACT 3 — Meet Seo Jiwoo & Secret Super-Speed (`2:12–3:30` | Foto: **0/12** | Video: **0/12**)
+### ACT 3 — Meet Seo Jiwoo & Secret Super-Speed (`2:12–3:30` | Foto: **4/12** | Video: **0/12**)
 *WAJIB lampirkan `characters/ref_jiwoo.jpg` (rambut pirang lembut / cream-blonde kanon)!*
 
 | Scene | Sudut Kamera | Deskripsi Singkat | Foto (GitHub) | Video (GitHub) | Status / Catatan |
 |---:|---|---|---:|---:|---|
-| 21 | `WIDE-EST` | Jiwoo keluar pintu kaca minimarket bawa kantong | `[ ]` | `[ ]` | Masuk batch foto otomatis berikutnya |
-| 22 | `SIDE-90` | Tracking samping Jiwoo jalan santai di trotoar | `[ ]` | `[ ]` | Masuk batch foto otomatis berikutnya |
-| 23 | `ECU` | Tangan buka kaleng makanan kucing + hidung kucing | `[ ]` | `[ ]` | Masuk batch foto otomatis berikutnya |
-| 24 | `OTS` | Dari balik kucing liar menengadah ke senyum Jiwoo | `[ ]` | `[ ]` | Masuk batch foto otomatis berikutnya |
+| 21 | `WIDE-EST` | Jiwoo keluar pintu kaca minimarket bawa kantong | `[x]` | `[ ]` | Foto siap di GitHub (`frames/scene_21.jpg`, Jiwoo pirang kanon!) |
+| 22 | `SIDE-90` | Tracking samping Jiwoo jalan santai di trotoar | `[x]` | `[ ]` | Foto siap di GitHub (`frames/scene_22.jpg`) |
+| 23 | `ECU` | Tangan buka kaleng makanan kucing + hidung kucing | `[x]` | `[ ]` | Foto siap di GitHub (`frames/scene_23.jpg`, abu-abu & calico) |
+| 24 | `OTS` | Dari balik kucing liar menengadah ke senyum Jiwoo | `[x]` | `[ ]` | Foto siap di GitHub (`frames/scene_24.jpg`, 2 kucing sama dgn Sc 23!) |
 | 25 | `WIDE-EST` | Anak kucing lari ke tengah jalan + lampu skuter! | `[ ]` | `[ ]` | Belum dibuat |
 | 26 | `3/4-OFF` | Reaksi panik Jiwoo berteriak menjatuhkan payung | `[ ]` | `[ ]` | Belum dibuat |
 | 27 | `SIDE-90` | Slow-motion kecepatan super Jiwoo sambar anak kucing | `[ ]` | `[ ]` | Belum dibuat |
